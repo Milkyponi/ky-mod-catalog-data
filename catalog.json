@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.0.0",
+  "updatedAt": "2026-12-09T00:00:00Z",
+  "minAppVersion": "0.1.0",
+  "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
+  "games": [
+    {
+      "id": "hades",
+      "title": "Hades",
+      "developer": "Supergiant Games",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/hades.webp",
+      "tags": [
+        "Roguelike",
+        "Action RPG"
+      ],
+      "storeIds": {
+        "steam": "1145360",
+        "epic": "Min",
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "Content/Game/Text/Languages.sjson",
+          "Content/Game/Text/en/_NPCData.en.sjson"
+        ],
+        "processNames": [
+          "Hades.exe",
+          "Hades"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-10-17",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "20.757 baris dialog cerita utama, dewa Olympus, bos, dan subtitle ambient."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/HadesIndoLocalization/releases/download/v1.0/HadesIndo.v1.0.zip",
+        "archiveSizeBytes": 1934147,
+        "archiveSha256": "d05e62af2bbb71030de35e0884d77960ece3938de2178cef9bc6d6d3e231a60f",
+        "stripPrefix": "",
+        "targetSubdir": "",
+        "excludeFiles": [
+          "PANDUAN_INSTALASI.txt"
+        ],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "Content/Mods/*Indo*",
+            "severity": "warn",
+            "message": "Terdeteksi mod bahasa lain di folder Content/Mods."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Pilih bahasa Bahasa Indonesia atau English di menu Language dalam game."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Cakupan 100% dialog cerita dan subtitle ambient (20.757 baris)."
+        ]
+      }
+    },
+    {
+      "id": "hades-2",
+      "title": "Hades II",
+      "developer": "Supergiant Games",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/hades-2.webp",
+      "tags": [
+        "Roguelike",
+        "Action RPG"
+      ],
+      "storeIds": {
+        "steam": "1145350",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "Content/Game/Text/Languages.sjson",
+          "Content/Game/Text/en/_HeroData.en.sjson"
+        ],
+        "processNames": [
+          "Hades2.exe",
+          "Hades2"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-10-23",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "30.741 baris dialog Melinoe, dewa Olympus, bos, lirik Scylla, dan ambient barks (dual-slot)."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/Hades2IndoLocalization/releases/download/v1.0.0/Hades2Indo_v1.0.0.zip",
+        "archiveSizeBytes": 3274084,
+        "archiveSha256": "ae42f58bba6ed60c891b32b5b7ce489daaad1fcc473abf76410799252a0b3c32",
+        "stripPrefix": "",
+        "targetSubdir": "",
+        "excludeFiles": [
+          "README.txt"
+        ],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [],
+        "platformHints": {
+          "all": [
+            "Aktif otomatis di slot English maupun pilihan Bahasa Indonesia di menu Language."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: 30.741 baris dialog terkemas dengan dukungan dual-slot (English dan Bahasa Indonesia)."
+        ]
+      }
+    },
+    {
+      "id": "lies-of-p",
+      "title": "Lies of P",
+      "developer": "NEOWIZ / Round8 Studio",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/lies-of-p.webp",
+      "tags": [
+        "Soulslike",
+        "Action RPG"
+      ],
+      "storeIds": {
+        "steam": "1627720",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "LiesofP/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+        ],
+        "processNames": [
+          "LOP-Win64-Shipping.exe",
+          "LiesofP.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.2.0",
+        "releasedAt": "2026-10-18",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "5.110 baris dialog cerita utama, DLC Overture, cutscene, surat suara, tutorial, dan lore Krat."
+        },
+        "strategy": "mod_folder_drop",
+        "downloadUrl": "https://github.com/Milkyponi/LiesOfPIndoLocalization/releases/download/v1.2/LiesofP_Indo_v1.2.zip",
+        "archiveSizeBytes": 2897771,
+        "archiveSha256": "260663cd9ea43a924e3dd50646091423e254be47288f00bb416345cc4824335c",
+        "stripPrefix": "",
+        "targetSubdir": "LiesofP/Content/Paks/~mods",
+        "excludeFiles": [
+          "README.txt",
+          "banner.png"
+        ],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "LiesofP/Content/Paks/~mods/*Indo*.pak",
+            "severity": "warn",
+            "message": "Terdeteksi file mod terjemahan lain di folder ~mods."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Mod bersifat non-destruktif di folder ~mods tanpa mengubah berkas asli game."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.2.0: Mencakup cerita utama + DLC Overture lengkap (5.110 baris)."
+        ]
+      }
+    },
+    {
+      "id": "cyberpunk-2077",
+      "title": "Cyberpunk 2077",
+      "developer": "CD PROJEKT RED",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/cyberpunk-2077.webp",
+      "tags": [
+        "Open World",
+        "Sci-Fi RPG"
+      ],
+      "storeIds": {
+        "steam": "1091500",
+        "epic": null,
+        "gog": "1423049311",
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "archive/pc/content/lang_en_text.archive"
+        ],
+        "processNames": [
+          "Cyberpunk2077.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-11-08",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "149.824 entri naskah Base Game + Phantom Liberty (dialog, shard, SMS, codex, dan radio)."
+        },
+        "strategy": "mod_folder_drop",
+        "downloadUrl": "https://github.com/Milkyponi/Cyberpunk2077IndoLocalization/releases/download/v1.0.0/Cyberpunk_2077_Indonesian_Translation_v1.0.0.zip",
+        "archiveSizeBytes": 6717142,
+        "archiveSha256": "71423596faf01a2859258af083bfe2ce6c2afc7fd7c20b85bbfe63fb0d36da86",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "archive/pc/mod/*indo*.archive",
+            "severity": "warn",
+            "message": "Terdeteksi arsip terjemahan Indonesia lain di archive/pc/mod."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Non-destruktif di archive/pc/mod tanpa perlu RED4ext atau ArchiveXL."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: 3.841 resource CR2W terkompilasi (Base Game + Phantom Liberty)."
+        ]
+      }
+    },
+    {
+      "id": "witcher-3",
+      "title": "The Witcher 3: Wild Hunt",
+      "developer": "CD PROJEKT RED",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/witcher-3.webp",
+      "tags": [
+        "Open World",
+        "Fantasy RPG"
+      ],
+      "storeIds": {
+        "steam": "292030",
+        "epic": null,
+        "gog": "1207664643",
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "content/content0/en.w3strings"
+        ],
+        "processNames": [
+          "witcher3.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.1",
+        "releasedAt": "2026-11-27",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "Dialog utama, Hearts of Stone, Blood and Wine, buku, bestiary, jurnal, dan deskripsi item."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/Witcher3IndoLocalization/releases/download/v1.0.1/The_Witcher_3_Indonesian_Translation_v1.0.1.zip",
+        "archiveSizeBytes": 7627345,
+        "archiveSha256": "73f0cd4018411b10dec7ce2e408ccce3ba8d01517ddf90f8bddc725ee1a86eab",
+        "stripPrefix": "The_Witcher_3_Indonesian_Translation_v1.0.1/TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "mods/*/content/en.w3strings",
+            "severity": "warn",
+            "message": "Ditemukan en.w3strings di folder mods/ yang akan menimpa mod ini."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Pastikan teks bahasa di pengaturan game diatur ke English."
+          ],
+          "linux": [
+            "Tips Linux/Proton: tambahkan --launcher-skip %command% di Steam Launch Options untuk melewati REDlauncher."
+          ],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.1: Pembaruan naskah lengkap Base Game + ekspansi Hearts of Stone dan Blood and Wine."
+        ]
+      }
+    },
+    {
+      "id": "atlas-fallen",
+      "title": "Atlas Fallen: Reign of Sand",
+      "developer": "Deck13 Interactive",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/atlas-fallen.webp",
+      "tags": [
+        "Action RPG",
+        "Adventure"
+      ],
+      "storeIds": {
+        "steam": "1230530",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "data_packages/pc/data_bin.toc",
+          "data_packages/pc/data_bin_0.dat"
+        ],
+        "processNames": [
+          "AtlasFallen.exe",
+          "AtlasFallen-DX12.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-11-27",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "12.567 entri dialog, misi sampingan, lore, bestiary, dan deskripsi Essence Stone (Reign of Sand)."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/AtlasFallenIndoLocalization/releases/download/v1.0.0/Atlas_Fallen_Indonesian_Translation_v1.0.0.zip",
+        "archiveSizeBytes": 130580570,
+        "archiveSha256": "b73878d8959a4885112013e25bc1be557df0908102ace6c508e92ee642b1b05d",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [],
+        "platformHints": {
+          "all": [
+            "Khusus versi Atlas Fallen: Reign of Sand."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Rilis publik penuh 12.567 string terverifikasi untuk Reign of Sand."
+        ]
+      }
+    },
+    {
+      "id": "dead-cells",
+      "title": "Dead Cells",
+      "developer": "Motion Twin",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/dead-cells.webp",
+      "tags": [
+        "Roguelite",
+        "Metroidvania"
+      ],
+      "storeIds": {
+        "steam": "588650",
+        "epic": null,
+        "gog": "1207666743",
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "res.pak"
+        ],
+        "processNames": [
+          "deadcells.exe",
+          "deadcells",
+          "deadcells_gl.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-12-08",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "3.858 entri dialog NPC, bos, lore room, deskripsi item, skill, dan affix (streaming res.pak patcher)."
+        },
+        "strategy": "heaps_pak_patch",
+        "downloadUrl": "https://github.com/Milkyponi/DeadCellsIndoLocalization/releases/download/v1.0.0/DeadCells-Indo-Patcher-v1.0.0.zip",
+        "archiveSizeBytes": 343919,
+        "archiveSha256": "42043f5f1f426ec5a0c137f308e95f402a40a124494ae5ceb3d819e0c7a44fcb",
+        "stripPrefix": "patch_data/",
+        "targetSubdir": "",
+        "patchEntries": [
+          "lang/main.en.mo",
+          "lang/main.en-US.mo"
+        ],
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [],
+        "platformHints": {
+          "all": [
+            "Pengguna Steam juga dapat berlangganan langsung via Steam Workshop tanpa menambal res.pak."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852783785",
+        "changelog": [
+          "v1.0.0: 3.858 entri terkemas dengan audit struktur penuh dan verifikasi in-game."
+        ]
+      }
+    },
+    {
+      "id": "danganronpa-thh",
+      "title": "Danganronpa: Trigger Happy Havoc",
+      "developer": "Spike Chunsoft",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/danganronpa-thh.webp",
+      "tags": [
+        "Visual Novel",
+        "Mystery"
+      ],
+      "storeIds": {
+        "steam": "413410",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "dr1_data_us.wad"
+        ],
+        "processNames": [
+          "DR1_us.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-10-24",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "Bahasa Indonesia & English",
+          "summary": "51.422 dialog cerita utama, Free Time Events, School Mode, dan Class Trial lengkap."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/Danganronpa1IndoLocalization/releases/download/v1.0.0/Danganronpa_THH_Indonesian_Translation_v1.0.0_DropIn.zip",
+        "archiveSizeBytes": 680842444,
+        "archiveSha256": "4a37562cd80d56f66380e44407d032e1c5f9545624d75521e0f3022a54c1e2bd",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [],
+        "platformHints": {
+          "all": [
+            "Paket Drop-In berukuran ~650 MB dengan dukungan unduhan resume."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Cakupan 100% Prologue sampai True Ending, FTE, dan School Mode (51.422 dialog)."
+        ]
+      }
+    },
+    {
+      "id": "balatro",
+      "title": "Balatro",
+      "developer": "LocalThunk",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/balatro.webp",
+      "tags": [
+        "Deckbuilder",
+        "Roguelike"
+      ],
+      "storeIds": {
+        "steam": "2379780",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "Balatro.exe"
+        ],
+        "processNames": [
+          "Balatro.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-10-23",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "Bahasa Indonesia (Gamer-Friendly)",
+          "summary": "150 Joker, 32 Voucher, 15 Booster Pack, Tarot, Planet, Spectral, dan 296 tombol UI."
+        },
+        "strategy": "user_appdata_drop",
+        "downloadUrl": "https://github.com/Milkyponi/BalatroIndoLocalization/releases/download/v1.0/Balatro_Indonesian_Localization_v1.0.zip",
+        "archiveSizeBytes": 46049,
+        "archiveSha256": "b0fea956def1ca7023c416b12c997d880b6eb81e3eb26e77c32d7d42b7908871",
+        "stripPrefix": "localization/",
+        "targetSubdir": "",
+        "appdataSubdir": "Balatro/localization",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [],
+        "platformHints": {
+          "all": [
+            "Dipasang ke folder AppData game sehingga tidak menyentuh berkas executable Balatro."
+          ],
+          "linux": [
+            "Otomatis mendeteksi prefix Proton Steam (compatdata/2379780) atau prefix Faugus Launcher."
+          ],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Lokalisasi lengkap 150 Joker, Shop, Vouchers, dan navigasi UI."
+        ]
+      }
+    },
+    {
+      "id": "mgr-revengeance",
+      "title": "Metal Gear Rising: Revengeance",
+      "developer": "PlatinumGames",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/mgr-revengeance.webp",
+      "tags": [
+        "Hack and Slash",
+        "Action"
+      ],
+      "storeIds": {
+        "steam": "235460",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "GameData/data000.cpk"
+        ],
+        "processNames": [
+          "METAL GEAR RISING REVENGEANCE.exe"
+        ]
+      },
+      "mod": {
+        "version": "2.0.0",
+        "releasedAt": "2026-10-21",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "8.760 dialog cutscene, Codec, radio tempur, deskripsi senjata, dan DLC Sam & Blade Wolf."
+        },
+        "strategy": "mod_folder_drop",
+        "downloadUrl": "https://github.com/Milkyponi/MGRIndoLocalization/releases/download/v1.0/MGR_Indo_Mod.zip",
+        "archiveSizeBytes": 4141890,
+        "archiveSha256": "3da551449dbeea11c642fd6005d7af7fb594adf761661fe05db01fa26785b8af",
+        "stripPrefix": "MGR_Indo_Mod/",
+        "targetSubdir": "",
+        "excludeFiles": [
+          "CARA_PASANG.txt"
+        ],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [],
+        "platformHints": {
+          "all": [
+            "Menggunakan loose-file override di GameData/ tanpa mengubah berkas .cpk asli."
+          ],
+          "linux": [
+            "Wajib tambahkan WINEDLLOVERRIDES=\"d3d9=n,b\" %command% di Steam/Heroic Launch Options agar File Limit Disabler aktif."
+          ],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v2.0.0: Universal Font Edition + File Limit Disabler (245 loose files aktif, base + DLC)."
+        ]
+      }
+    },
+    {
+      "id": "hellraiser-revival",
+      "title": "Clive Barker's Hellraiser: Revival",
+      "developer": "Saber Interactive",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/hellraiser-revival.webp",
+      "tags": [
+        "Survival Horror",
+        "Narrative"
+      ],
+      "storeIds": {
+        "steam": null,
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "Hellraiser/Content/Paks/pakchunk0-Windows.pak"
+        ],
+        "processNames": [
+          "Hellraiser-Win64-Shipping.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-10-25",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "5.081 entri dialog Prologue s/d Epilogue, barks, dokumen lore, tutorial, dan deskripsi item."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/HellraiserRevivalIndoLocalization/releases/download/v1.0/Hellraiser_Revival_Indonesian_Translation_v1.0.zip",
+        "archiveSizeBytes": 84116470,
+        "archiveSha256": "6a44bb286a6a6fb2fe249dbe5cc8d01c5c12849feacadd45eaf7eec68ede313e",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [],
+        "platformHints": {
+          "all": [
+            "Berjalan langsung pada 9 slot bahasa bawaan game (termasuk English)."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Seluruh 5.081 entri dialog, barks, dan lore terinjeksi penuh."
+        ]
+      }
+    }
+  ]
+}
