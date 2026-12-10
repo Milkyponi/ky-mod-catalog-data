@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-09T00:00:00Z",
-  "minAppVersion": "0.1.0",
+  "catalogVersion": "1.1.0",
+  "updatedAt": "2026-12-10T07:30:00Z",
+  "minAppVersion": "1.1.0",
   "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
   "games": [
     {
@@ -487,11 +487,12 @@
           "uiLang": "Bahasa Indonesia & English",
           "summary": "51.422 dialog cerita utama, Free Time Events, School Mode, dan Class Trial lengkap."
         },
-        "strategy": "file_replace",
-        "downloadUrl": "https://github.com/Milkyponi/Danganronpa1IndoLocalization/releases/download/v1.0.0/Danganronpa_THH_Indonesian_Translation_v1.0.0_DropIn.zip",
-        "archiveSizeBytes": 680842444,
-        "archiveSha256": "4a37562cd80d56f66380e44407d032e1c5f9545624d75521e0f3022a54c1e2bd",
-        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "strategy": "agar_wad_patch",
+        "targetWad": "dr1_data_us.wad",
+        "downloadUrl": "https://github.com/Milkyponi/Danganronpa1IndoLocalization/releases/download/v1.0.0/Danganronpa_THH_Indonesian_Translation_v1.0.0_Patcher.zip",
+        "archiveSizeBytes": 9223416,
+        "archiveSha256": "ae9b4c43596c497437e922980e2b15056edb6aa30c0606bf92afa90ce067b7fd",
+        "stripPrefix": "dr1_patch_workspace/",
         "targetSubdir": "",
         "excludeFiles": [],
         "variants": [],
@@ -500,13 +501,14 @@
         "conflictRules": [],
         "platformHints": {
           "all": [
-            "Paket Drop-In berukuran ~650 MB dengan dukungan unduhan resume."
+            "Menggunakan Delta WAD Patcher native Rust (~8,8 MB, 73x lebih kecil dari Drop-In 649 MB) dengan compact delta backup ~10 MB."
           ],
           "linux": [],
           "windows": []
         },
         "steamWorkshopUrl": null,
         "changelog": [
+          "v1.0.0 (Delta WAD): Migrasi katalog ke paket delta 8,8 MB dengan streaming AGAR WAD patcher & compact backup (~10 MB).",
           "v1.0.0: Cakupan 100% Prologue sampai True Ending, FTE, dan School Mode (51.422 dialog)."
         ]
       }
