@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.2.0",
-  "updatedAt": "2026-12-13T18:20:00Z",
+  "catalogVersion": "1.2.1",
+  "updatedAt": "2026-12-14T09:00:00Z",
   "minAppVersion": "1.1.0",
   "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
   "games": [
@@ -417,19 +417,19 @@
         ]
       },
       "mod": {
-        "version": "1.0.0",
-        "releasedAt": "2026-12-08",
+        "version": "1.0.1",
+        "releasedAt": "2026-12-14",
         "author": "Milky Brain Localization",
         "coverage": {
           "percent": 100,
           "dialogueLang": "Bahasa Indonesia",
           "uiLang": "English Original",
-          "summary": "3.858 entri dialog NPC, bos, lore room, deskripsi item, skill, dan affix (streaming res.pak patcher)."
+          "summary": "3.850 entri dialog NPC, bos, lore room, deskripsi item, skill, dan affix (streaming res.pak patcher, 0 kebocoran nama senjata/item CDB)."
         },
         "strategy": "heaps_pak_patch",
-        "downloadUrl": "https://github.com/Milkyponi/DeadCellsIndoLocalization/releases/download/v1.0.0/DeadCells-Indo-Patcher-v1.0.0.zip",
-        "archiveSizeBytes": 343919,
-        "archiveSha256": "42043f5f1f426ec5a0c137f308e95f402a40a124494ae5ceb3d819e0c7a44fcb",
+        "downloadUrl": "https://github.com/Milkyponi/DeadCellsIndoLocalization/releases/download/v1.0.1/DeadCells-Indo-Patcher-v1.0.1.zip",
+        "archiveSizeBytes": 343888,
+        "archiveSha256": "cf48953d367a9e1db944dbb0525d415ada07d1ebdf66a699013ed3de816c3b28",
         "stripPrefix": "patch_data/",
         "targetSubdir": "",
         "patchEntries": [
@@ -450,6 +450,7 @@
         },
         "steamWorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852783785",
         "changelog": [
+          "v1.0.1: Perbaikan kolisi penamaan senjata/mutasi/kategori (Cross, Melee, Pet, Ranged, Explorer's Instinct, The Bank, Cancel, pan) dan guard otomatis data.cdb.",
           "v1.0.0: 3.858 entri terkemas dengan audit struktur penuh dan verifikasi in-game."
         ]
       }
