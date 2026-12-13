@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.1.0",
-  "updatedAt": "2026-12-10T07:30:00Z",
+  "catalogVersion": "1.2.0",
+  "updatedAt": "2026-12-13T18:20:00Z",
   "minAppVersion": "1.1.0",
   "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
   "games": [
@@ -688,6 +688,73 @@
         "steamWorkshopUrl": null,
         "changelog": [
           "v1.0.0: Seluruh 5.081 entri dialog, barks, dan lore terinjeksi penuh."
+        ]
+      }
+    },
+    {
+      "id": "drunken-goddess-reflux",
+      "title": "Drunken Goddess Reflux",
+      "developer": "Alliance Arts Inc.",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/drunken-goddess-reflux.webp",
+      "tags": [
+        "Indie",
+        "Card Game",
+        "Dark Comedy"
+      ],
+      "storeIds": {
+        "steam": "4150720",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/PUKEY_GODDESS_SHOT_TRICK-Windows.utoc",
+          "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/PUKEY_GODDESS_SHOT_TRICK-Windows.ucas"
+        ],
+        "processNames": [
+          "PUKEY_GODDESS_SHOT_TRICK.exe",
+          "PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-12-14",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "1.040 entri (1.027 string berubah) mencakup 100% dialog, narasi, deskripsi kartu, aturan, memo lore, dan tutorial gaya non-baku."
+        },
+        "strategy": "mod_folder_drop",
+        "downloadUrl": "https://github.com/Milkyponi/DrunkenGoddessRefluxIndoLocalization/releases/download/v1.0.0/Drunken_Goddess_Reflux_Indonesian_Translation_v1.0.0.zip",
+        "archiveSizeBytes": 1628916,
+        "archiveSha256": "f24bc73066b82c5ed05cd730647047ba64924ae27f12bb0923929b653d5484ca",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/*Indo*.utoc",
+            "severity": "warn",
+            "message": "Terdeteksi file mod lokalisasi lain di folder ~mods."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Mod bersifat non-destruktif di folder ~mods (~1,7 MB) tanpa mengubah berkas asli game. Aktif otomatis pada bahasa English."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Rilis perdana 100% dialog & deskripsi Bahasa Indonesia gaya non-baku (UE 5.8 IoStore ~mods)."
         ]
       }
     }
