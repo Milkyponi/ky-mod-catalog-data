@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.2.1",
-  "updatedAt": "2026-12-14T09:00:00Z",
+  "catalogVersion": "1.3.0",
+  "updatedAt": "2026-12-14T16:05:00Z",
   "minAppVersion": "1.1.0",
   "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
   "games": [
@@ -756,6 +756,80 @@
         "steamWorkshopUrl": null,
         "changelog": [
           "v1.0.0: Rilis perdana 100% dialog & deskripsi Bahasa Indonesia gaya non-baku (UE 5.8 IoStore ~mods)."
+        ]
+      }
+    },
+    {
+      "id": "windblown",
+      "title": "Windblown",
+      "developer": "Motion Twin",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/windblown.webp",
+      "tags": [
+        "Action Roguelite",
+        "Co-op",
+        "Indie"
+      ],
+      "storeIds": {
+        "steam": "1911610",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "Windblown.exe",
+          "Windblown_Data/StreamingAssets/aa/catalog.bin"
+        ],
+        "processNames": [
+          "Windblown.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-12-14",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "5.423 entri (5.182 string berubah lintas 13 tabel) mencakup 100% dialog utama, NPC Ark, quest, biome, Sanctuary/Ending, lore Memori, surat Codex, tutorial, objektif, serta deskripsi Boon/Weapon/Trinket/Upgrade/Tooltip/Achievement."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/WindblownIndoLocalization/releases/download/v1.0.0/Windblown_Indonesian_Translation_v1.0.0.zip",
+        "archiveSizeBytes": 2014786,
+        "archiveSha256": "4d4cd7963ae3b14eaa9fa52eef7a13a7b47532ea5684ba6bf7b6d50e150107be",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {
+          "Windblown_Data/StreamingAssets/aa/catalog.bin": [
+            "155200e3d66944c02366a8eeba77ca654a9165f0a3ac5cb69bddbe6665e2d418"
+          ],
+          "Windblown_Data/StreamingAssets/aa/StandaloneWindows64/0481485bfe25b93ca9ae06f53c853b2f.bundle": [
+            "7d10789bc6f7ac18d0ee53ff12b9c6c91aab8604cc4f6f8c435fcb407a9e9b74"
+          ]
+        },
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "BepInEx/plugins/*",
+            "severity": "warn",
+            "message": "Terdeteksi plugin BepInEx; mod ini berjalan native tanpa mod loader dan tetap disarankan memeriksa kompatibilitas jika memakai plugin teks lain."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Target Steam BuildID 27257348 (Unity 6000.3.20f1). Langsung aktif otomatis pada bahasa English bawaan tanpa BepInEx/MelonLoader.",
+            "Jika Windblown baru mendapat patch Early Access yang mengubah hash file, tunggu pembaruan mod terbaru sebelum menimpa catalog.bin."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia (5.182 string berubah lintas 13 StringTable, English UI & nama item original, native Addressables CRC patch tanpa mod loader)."
         ]
       }
     }
