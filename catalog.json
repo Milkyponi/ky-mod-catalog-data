@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.3.0",
-  "updatedAt": "2026-12-14T16:05:00Z",
+  "catalogVersion": "1.4.0",
+  "updatedAt": "2026-12-20T19:40:00Z",
   "minAppVersion": "1.1.0",
   "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
   "games": [
@@ -830,6 +830,78 @@
         "steamWorkshopUrl": null,
         "changelog": [
           "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia (5.182 string berubah lintas 13 StringTable, English UI & nama item original, native Addressables CRC patch tanpa mod loader)."
+        ]
+      }
+    },
+    {
+      "id": "yakuza-kiwami-3",
+      "title": "Yakuza Kiwami 3 & Dark Ties",
+      "developer": "Ryu Ga Gotoku Studio",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/yakuza-kiwami-3.webp",
+      "tags": [
+        "Action Adventure",
+        "Beat 'em Up",
+        "Story Rich"
+      ],
+      "storeIds": {
+        "steam": "3937550",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "runtime/media/yakuzakiwami3.exe",
+          "runtime/media/data/db.bis.en.par"
+        ],
+        "processNames": [
+          "yakuzakiwami3.exe",
+          "startup.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-12-21",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "39.612 string aktif berubah lintas 66 tabel ARMP v2 (44.094 sel teraudit) mencakup 100% cutscene & dialog Yakuza Kiwami 3 + Dark Ties, substories, pilihan dialog, quest, profil, mail, manual, deskripsi item/skill, minigame, dan kuis Morning Glory."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/YakuzaKiwami3IndoLocalization/releases/download/v1.0.0/Yakuza_Kiwami_3_Indonesian_Translation_v1.0.0.zip",
+        "archiveSizeBytes": 9973055,
+        "archiveSha256": "4e1aee749b31e2d3def8dd6da2031f1f79cf4b4ce103ccaa736d2a903479952e",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {
+          "runtime/media/data/db.bis.en.par": [
+            "b6005cc680ed786815d9182adcdf0b1dff93bd171759f70fe2fdf37e6f4e1981"
+          ]
+        },
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "runtime/media/mods/*/db.bis.en.par",
+            "severity": "warn",
+            "message": "Terdeteksi mod db.bis.en.par lain di folder SRMM (runtime/media/mods/); dapat menimpa teks Bahasa Indonesia jika Parless aktif."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Target Steam BuildID 22369130 (Dragon Engine). Berjalan native via Direct db.bis.en.par Replacement tanpa SRMM/Parless dan aman dari Denuvo.",
+            "Pastikan bahasa teks di pengaturan game tetap diatur ke English."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia Yakuza Kiwami 3 & Dark Ties (39.612 string aktif lintas 66 tabel ARMP v2, English UI original, global QA sweep)."
         ]
       }
     }
