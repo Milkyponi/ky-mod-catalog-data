@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.4.1",
-  "updatedAt": "2026-12-21T18:48:00Z",
+  "catalogVersion": "1.5.0",
+  "updatedAt": "2026-12-26T06:10:00Z",
   "minAppVersion": "1.1.0",
   "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
   "games": [
@@ -907,6 +907,75 @@
         "changelog": [
           "v1.0.1: Perbaikan pemenggalan baris (2D frame-bounds reflow) pada 1.437 sel lintas 12 tabel non-auto-wrap (cutscene auth.bin/sound_auth.bin, profil, mail, completion flavor, popup) agar teks tidak menembus tepi frame layar.",
           "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia Yakuza Kiwami 3 & Dark Ties (39.612 string aktif lintas 66 tabel ARMP v2, English UI original, global QA sweep)."
+        ]
+      }
+    },
+    {
+      "id": "monster-hunter-world",
+      "title": "Monster Hunter: World + Iceborne",
+      "developer": "Capcom",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/monster-hunter-world.webp",
+      "tags": [
+        "Action RPG",
+        "Co-op",
+        "Hunting"
+      ],
+      "storeIds": {
+        "steam": "582010",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "MonsterHunterWorld.exe",
+          "chunk/chunkG0.bin"
+        ],
+        "processNames": [
+          "MonsterHunterWorld.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-12-26",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "29.159 string berubah lintas 925 file .gmd mencakup 100% cutscene Base World + Iceborne, dialog NPC Astera/Seliana, Field Handler & Palico, Quest Board & Bounties, Tutorial, Loading Screen Tips (termasuk PC/Steam override), Hunter's Notes Bestiary, serta deskripsi Item, Armor, 14 Senjata, Skill, Canteen, dan Mantle/Tools."
+        },
+        "strategy": "mod_folder_drop",
+        "downloadUrl": "https://github.com/Milkyponi/MonsterHunterWorldIndoLocalization/releases/download/v1.0.0/Monster_Hunter_World_Indonesian_Translation_v1.0.0.zip",
+        "archiveSizeBytes": 2426001,
+        "archiveSha256": "1f5a4e36807e2febe30881029e0a5cd886a7eef88d874857f8c0183417e8a5e5",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "nativePC/common/text/*_eng.gmd",
+            "severity": "warn",
+            "message": "Terdeteksi mod teks nativePC/common/text/*_eng.gmd lain yang mungkin menimpa sebagian terjemahan Bahasa Indonesia."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Berjalan native via folder nativePC/ (Zero-DLL, tidak membutuhkan Stracker's Loader).",
+            "Pastikan pengaturan Text Language di dalam game tetap diatur ke English."
+          ],
+          "linux": [
+            "Kompatibel penuh dengan Steam Proton & Steam Deck tanpa launch options tambahan."
+          ],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia Monster Hunter: World + Iceborne (29.159 string berubah lintas 925 file .gmd, Zero-DLL nativePC/, English UI original, termasuk PC/Steam loading tips override)."
         ]
       }
     }
