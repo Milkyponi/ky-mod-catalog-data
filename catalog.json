@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.5.0",
-  "updatedAt": "2026-12-26T06:10:00Z",
+  "catalogVersion": "1.6.0",
+  "updatedAt": "2026-12-27T05:30:00Z",
   "minAppVersion": "1.1.0",
   "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
   "games": [
@@ -976,6 +976,78 @@
         "steamWorkshopUrl": null,
         "changelog": [
           "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia Monster Hunter: World + Iceborne (29.159 string berubah lintas 925 file .gmd, Zero-DLL nativePC/, English UI original, termasuk PC/Steam loading tips override)."
+        ]
+      }
+    },
+    {
+      "id": "yakuza-kiwami-2",
+      "title": "Yakuza Kiwami 2 (2025)",
+      "developer": "Ryu Ga Gotoku Studio",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/yakuza-kiwami-2.webp",
+      "tags": [
+        "Action Adventure",
+        "Beat 'em Up",
+        "Story Rich"
+      ],
+      "storeIds": {
+        "steam": "3717340",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "runtime/media/yakuzakiwami2_r.exe",
+          "runtime/media/data/db.par"
+        ],
+        "processNames": [
+          "yakuzakiwami2_r.exe",
+          "startup.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2026-12-27",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "30.789 string aktif berubah lintas 36 tabel ARMP v1 (31.864 entri teraudit) mencakup 100% cutscene & dialog Main Story Kiryu, Majima Saga, Flashback Yakuza 1, 76/76 Substory Kamurocho & Sotenbori, Cabaret Club Grand Prix, Clan Creator, pilihan dialog, obrolan warga, misi, mail, profil, manual, deskripsi item/skill, karaoke, gravure, mahjong, shogi, dan Coliseum."
+        },
+        "strategy": "file_replace",
+        "downloadUrl": "https://github.com/Milkyponi/YakuzaKiwami2IndoLocalization/releases/download/v1.0.0/Yakuza_Kiwami_2_Indonesian_Translation_v1.0.0.zip",
+        "archiveSizeBytes": 63501515,
+        "archiveSha256": "597dc2d167de4dc0a84a27b3c62b04f6c72079ab6f0f20ed8d354a9a42c73355",
+        "stripPrefix": "TIMPA_KE_FOLDER_GAME/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {
+          "runtime/media/data/db.par": [
+            "61127a4470c6f5adcbb0e6c64e259fbc2bcb3213ef1f78ea8694ecce33c53298"
+          ]
+        },
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "runtime/media/mods/*/db.par",
+            "severity": "warn",
+            "message": "Terdeteksi mod db.par lain di folder SRMM (runtime/media/mods/); dapat menimpa teks Bahasa Indonesia jika Parless aktif."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Khusus Yakuza Kiwami 2 versi 2025 (Steam AppID 3717340, BuildID 21583042, folder 'Yakuza Kiwami 2 R'). Tidak kompatibel dengan versi Legacy 2019 (AppID 927380).",
+            "Berjalan native via Direct db.par Replacement tanpa SRMM/Parless (Zero-DLL). Pastikan bahasa teks di pengaturan game tetap diatur ke English."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia Yakuza Kiwami 2 (2025) — 30.789 string aktif lintas 36 tabel ARMP v1, English UI original, 28/28 baris Hangul Jingweon Mafia terjaga, 2D frame-bounds reflow, lolos Double-Audit Global & In-Game Smoke Test."
         ]
       }
     }
