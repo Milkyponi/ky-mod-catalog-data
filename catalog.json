@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.7.0",
-  "updatedAt": "2026-12-30T11:25:00Z",
+  "catalogVersion": "1.8.0",
+  "updatedAt": "2027-01-02T07:06:00Z",
   "minAppVersion": "1.2.0",
   "requestEndpoint": "https://api.milkybrain.my.id/v1/mod-request",
   "games": [
@@ -1116,6 +1116,75 @@
         "steamWorkshopUrl": null,
         "changelog": [
           "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia Yakuza 0 — 56.474 string aktif lintas 147 arsip/file, latar 1988, English UI original, glosarium istilah kunci konsisten (Tanah Kosong, Penguasa Malam, Naga Dojima, Anjing Gila Shimano), 0x800 PARC sector-aligned, lolos Global Double-Audit, Full Forensic Verify & In-Game Smoke Test."
+        ]
+      }
+    },
+    {
+      "id": "yakuza-0-directors-cut",
+      "title": "Yakuza 0 Director's Cut",
+      "developer": "Ryu Ga Gotoku Studio",
+      "coverImage": "https://raw.githubusercontent.com/Milkyponi/ky-mod-catalog-data/main/covers/yakuza-0-directors-cut.webp",
+      "tags": [
+        "Action",
+        "Beat 'em up",
+        "Crime Drama",
+        "Story Rich"
+      ],
+      "storeIds": {
+        "steam": "2988580",
+        "epic": null,
+        "gog": null,
+        "xbox": null
+      },
+      "fingerprints": {
+        "requiredFiles": [
+          "runtime/media/yakuza0_dc.exe",
+          "runtime/media/data/db.gld/en/sound_auth_text.bin",
+          "runtime/media/data/bootpar/boot.par"
+        ],
+        "processNames": [
+          "yakuza0_dc.exe"
+        ]
+      },
+      "mod": {
+        "version": "1.0.0",
+        "releasedAt": "2027-01-02",
+        "author": "Milky Brain Localization",
+        "coverage": {
+          "percent": 100,
+          "dialogueLang": "Bahasa Indonesia",
+          "uiLang": "English Original",
+          "summary": "60.452 string aktif berubah lintas 41 file/arsip (62.167 entri teraudit, Dual-Audio JA & EN Dub) mencakup 100% Cutscene Utama + Cutscene Baru Director's Cut, Heat Actions, Voice/Battle Subtitles, Mode Baru Red Light Raid, Map Info, Trophy, Options, Main Story, Substory, Bisnis, Hostess, Toko, Snitch, AI Popup, Boot/Stay Tables, Mail, Pocket Circuit, & Minigame."
+        },
+        "strategy": "rgg_parc_patch",
+        "downloadUrl": "https://github.com/Milkyponi/Yakuza0DirectorsCutIndoLocalization/releases/download/v1.0.0/Yakuza_0_Directors_Cut_Indonesian_Translation_v1.0.0_KYMod.zip",
+        "archiveSizeBytes": 5202100,
+        "archiveSha256": "e9288f5429fe41591777c5f7a1a4317a15a71308b30e92efe9dcd5b4ce91393d",
+        "stripPrefix": "patch_root/",
+        "targetSubdir": "",
+        "excludeFiles": [],
+        "variants": [],
+        "knownVanillaHashes": {},
+        "previousModHashes": {},
+        "conflictRules": [
+          {
+            "type": "glob_exists",
+            "pattern": "runtime/media/mods/*",
+            "severity": "warn",
+            "message": "Terdeteksi folder mod SRMM/Parless (runtime/media/mods/); mod teks di sana dapat menimpa terjemahan Bahasa Indonesia jika Parless aktif."
+          }
+        ],
+        "platformHints": {
+          "all": [
+            "Menggunakan Native Rust RGG PARC v2.1 + Loose ARMP v2 Delta Patcher (4,96 MB, Zero-DLL tanpa YakuzaParless/dinput8.dll) dengan compact delta backup dan 1-klik rollback 100% vanilla.",
+            "Khusus Yakuza 0 Director's Cut (Steam AppID 2988580, runtime/media/yakuza0_dc.exe). Tidak kompatibel dengan Yakuza 0 versi 2018 (AppID 638970). Membutuhkan KY-Mod Catalog v1.2.0+."
+          ],
+          "linux": [],
+          "windows": []
+        },
+        "steamWorkshopUrl": null,
+        "changelog": [
+          "v1.0.0: Rilis perdana 100% lokalisasi Bahasa Indonesia Yakuza 0 Director's Cut — 60.452 string aktif lintas 41 file/arsip, dukungan Dual-Audio JA & EN Dub, cutscene baru Director's Cut, mode Red Light Raid, English UI original, glosarium era 1988 konsisten, 0x800 PARC & 16B ARMP v2 sector-aligned, lolos Global Audit, Full Forensic Verify & Final In-Game Smoke Test."
         ]
       }
     }
